@@ -51,7 +51,7 @@ export const taskColumns: Array<ColumnDef<{}, TaskListModel>> = [
             <summary className="btn bg-transparent border-none h-auto w-auto p-0">
               <Ellipsis size={20} />
             </summary>
-            <ul className="menu dropdown-content ml-1 bg-white text-background w-24 p-0 px-3 py-1 flex flex-col">
+            <ul className="menu dropdown-content ml-1 bg-white text-background w-24 p-0 px-3 py-1 flex flex-col ">
               <Link
                 className="hover:bg-gray-200 w-full items-start"
                 href={`/tasks?delete=${row.original.id}`}

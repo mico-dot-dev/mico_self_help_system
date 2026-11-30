@@ -18,7 +18,7 @@ async function page({ searchParams }: PageProps) {
   }
 
   return (
-    <div className=" h-full overflow-y-scroll">
+    <div className="h-full overflow-y-scroll">
       <header className="flex flex-col">
         <TaskHeader />
         {/* <TaskStatisticsWrapper /> */}

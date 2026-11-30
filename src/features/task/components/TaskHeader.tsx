@@ -64,10 +64,11 @@ function TaskHeader() {
           Here's what's happening with your task today
         </p>
       </div>
-      <div className="grid grid-cols-2 grid-rows-2 gap-1 ">
-        {cardInfo.map((info, i) => {
-          return <TaskInfoCard key={i} {...info} />;
-        })}
+      <div className="grid grid-cols-2 grid-rows-2 gap-3 lg:grid-cols-4 lg:grid-rows-1">
+        {/* {cardInfo.map((info, i) => {
+          return <></>;
+          // return <TaskInfoCard key={i} {...info} />;
+        })} */}
         {/* <div className="card-base col-span-2 p-3">
           <p>Focus Mode</p>
         </div> */}
