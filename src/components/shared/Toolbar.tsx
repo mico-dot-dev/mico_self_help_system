@@ -25,8 +25,8 @@ function Toolbar({
           </div>
         )}
         {/* Add Button */}
-        <div className="flex min-h-full pl-3">
-          {buttonModule && <AddButton content={buttonModule} size="default" />}
+        <div className="flex min-h-full pl-3 items-center ">
+          {buttonModule && <AddButton content={buttonModule} size="lg" />}
         </div>
       </div>
       {toolBarProps && (
