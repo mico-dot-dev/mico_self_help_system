@@ -14,7 +14,7 @@ function DataShowcase<T extends RowData>({
       <div className="lg:block hidden">
         <DataTable columns={columns} data={data} module={module} />
       </div>
-      <ul className="lg:hidden">
+      <ul className="lg:hidden flex flex-col gap-3">
         {data.map((item, i) => (
           <CardComponent data={item} key={i} />
         ))}
